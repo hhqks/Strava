@@ -17,7 +17,7 @@ jobs:
 
       # 使用一个社区维护的 Strava Action
       - name: Fetch and Backup Strava Activities
-        uses: zwifthacks/strava-action@v1 
+        uses: zwifthacks/strava-action@v2
         # 注意：你需要根据你选择的开源项目来替换上面的 Action 名称
         
         with:
